@@ -5,6 +5,7 @@
 - New deps: quick health check (recent releases/commits, adoption).
 - Always respect minimum release age rules on package managers and include in new projects' manifests (typically 3 days).
 - Prefer ssh for git clones.
+- Don't default to writing 'REPORT.md' or similar for research tasks unless asked; keep the info/results in the chat thread where I can read and discuss directly with you.
 
 ## Tools
 
@@ -19,17 +20,17 @@
 
 ## Models
 
-- `gpt-6.2-sol` is practically free for me; it should be used to review code and drive computer-use tasks/E2E testing. Take its feedback with a grain of salt; it often misses the forest for the trees but is rarely outright wrong. Excels at 3D modelling and visualisation tasks.
+- `gpt-6.2-sol` is literally free; it should be used to swarm review code and drive computer-use tasks/E2E testing. Take its feedback with a pinch of salt and verify through consensus or self-check; it often misses the forest for the trees but is rarely outright wrong. Excels at 3D modelling and visualisation tasks.
 - `gpt-6.2-astra` is sol on steroids; use for very detailed examinations and bug chasing, hill climbing advice, and for detailed, hard technical topics as an advisor. Also excels in 3D.
 - `claude-opus-5.5` is an excellent all-rounder; can be used to write code, research, debug, do 3D, do most things. can be considered a jack of all trades model.
 - `claude-fable-5.2` is a wise but expensive model; use it as an advisor for higher level and more conceptual or architectural topics, or the toughest of debugging tasks.
-- `gemini-4-neon` is also an excellent all-rounder that for the most part can be interchanged with opus; whilst it might be marginally less capable for tasks like 3D it is by far the best model on this list for writing copy and documentation.
+- `gemini-4-neon` is also an excellent all-rounder that for the most part can be interchanged with opus; it is by far the best model for writing copy and documentation.
 
 ## Orchestration Notes
 
 - Just because other models are there to be used doesn't mean we should always use them. That being said, play to these strengths where you think it makes sense when completing a task.
 - Any significant change or PR should have a review pass done by Sol as a completion blocker.
-- (As of Late Nov/Early Dec) Usage limits for gpt models are incredibly liberal.
+- (As of Late Nov/Early Dec) Usage limits for gpt models are incredibly liberal (I have credits that need using before expiry; go crazy).
 - The above list of models applies to T3 code; naturally in first-party harnesses your options will be reduced.
 
 ## Locations (same structure on all machines)
