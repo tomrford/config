@@ -481,6 +481,26 @@ url = "https://github.com/cli/cli/releases/download/v2.102.0/gh_2.102.0_windows_
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/599854760"
 provenance = "github-attestations"
 
+[[tools."github:openclaw/remindctl"]]
+version = "0.3.9"
+backend = "github:openclaw/remindctl"
+specifiers = ["0.3.9"]
+
+[tools."github:openclaw/remindctl".options]
+asset_pattern = "remindctl-macos.zip"
+
+[tools."github:openclaw/remindctl"."platforms.macos-arm64"]
+checksum = "sha256:6db69578bef36c83d5c40560103a10026b1fd2ecfc45c4ef695eee0ade5527ad"
+checksum_source = "mise-versions"
+url = "https://github.com/openclaw/remindctl/releases/download/v0.3.9/remindctl-macos.zip"
+url_api = "https://api.github.com/repos/openclaw/remindctl/releases/assets/661255946"
+
+[tools."github:openclaw/remindctl"."platforms.macos-x64"]
+checksum = "sha256:6db69578bef36c83d5c40560103a10026b1fd2ecfc45c4ef695eee0ade5527ad"
+checksum_source = "mise-versions"
+url = "https://github.com/openclaw/remindctl/releases/download/v0.3.9/remindctl-macos.zip"
+url_api = "https://api.github.com/repos/openclaw/remindctl/releases/assets/661255946"
+
 [[tools."github:tomrford/tasks"]]
 version = "0.1.0"
 backend = "github:tomrford/tasks"
@@ -539,6 +559,23 @@ checksum = "sha256:42d49992b240057104f051ef095c15a6f130f6570330a3e4e31d7ce5785d1
 checksum_source = "mise-versions"
 url = "https://github.com/tomrford/tasks/releases/download/v0.1.0/tasks_v0.1.0_darwin_amd64.tar.gz"
 url_api = "https://api.github.com/repos/tomrford/tasks/releases/assets/775933994"
+
+[[tools."github:voidzero-dev/vite-plus"]]
+version = "1.8.0"
+backend = "github:voidzero-dev/vite-plus"
+specifiers = ["1.8.0"]
+
+[tools."github:voidzero-dev/vite-plus"."platforms.macos-arm64"]
+checksum = "sha256:cc7dffc938d6fb91445e2a4c37825dc933ff3b1d7a480a9f17bf8b4f77357421"
+url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.8.0/vp-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/voidzero-dev/vite-plus/releases/assets/785535742"
+provenance = "github-attestations"
+
+[tools."github:voidzero-dev/vite-plus"."platforms.macos-x64"]
+checksum = "sha256:1b8e825a2031994358df0681a3f41bf3e5079ebff1697442c5de19aad68a42f4"
+url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.8.0/vp-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/voidzero-dev/vite-plus/releases/assets/785535741"
+provenance = "github-attestations"
 
 [[tools.go]]
 version = "1.27.3"

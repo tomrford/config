@@ -21,3 +21,6 @@
 [user]
 	email = t@tomrford.com
 	name = Tom Ford
+[credential "https://github.com"]
+	helper = ""
+	helper = !gh auth git-credential

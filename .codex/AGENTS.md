@@ -4,7 +4,7 @@
 
 - New deps: quick health check (recent releases/commits, adoption).
 - Always respect minimum release age rules on package managers and include in new projects' manifests (typically 3 days).
-- Prefer ssh for git clones.
+- Prefer https for git clones.
 - Don't default to writing 'REPORT.md' or similar for research tasks unless asked; keep the info/results in the chat thread where I can read and discuss directly with you.
 
 ## Tools
