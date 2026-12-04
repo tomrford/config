@@ -15,3 +15,6 @@ if command -v launchctl >/dev/null 2>&1; then
   fi
   unset _ssh_auth_sock
 fi
+
+# Vite+ bin (https://viteplus.dev)
+. "/Users/tomford/.config/vite-plus/env"
