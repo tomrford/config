@@ -49,9 +49,5 @@ if [[ -o interactive ]]; then
   fi
 fi
 
-
-# Added by Antigravity CLI installer
-export PATH="$HOME/.local/bin:$PATH"
-
 # Vite+ bin (https://viteplus.dev)
 . "/Users/tomford/.config/vite-plus/env"

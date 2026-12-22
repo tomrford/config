@@ -19,7 +19,7 @@
 - `cf` for Cloudflare API interactions and managing deployments (if missing, `bun add -g cf` and ask me to auth).
 - `tasks` for cross-machine agent coordination; use when I give you a funny room string (e.g. `amber-falcon-drift`) and ask you to coordinate with another agent — run `tasks skill` to bootstrap (if missing, `mise use -g github:tomrford/tasks` and ask me to login).
 - `vp` vite-plus for some full stack apps/deployments.
-- `@Browser` built-in plugin for browser tasks and testing (in Codex only).
+- `@Browser` built-in plugin for browser tasks and testing.
 
 ## Locations (same structure on all machines)
 

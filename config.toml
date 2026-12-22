@@ -46,17 +46,11 @@ dotfiles.default_mode = "symlink"
 [dotfiles]
 "~/.agents/skills" = { source = "agent-skills/skills" }
 "~/.bunfig.toml" = {}
-"~/.claude/CLAUDE.md" = { source = ".codex/AGENTS.md" }
-"~/.claude/skills" = { source = "agent-skills/skills" }
 "~/.codex/AGENTS.md" = {}
 "~/.config/git/config" = {}
 "~/.config/nvim" = {}
 "~/.config/starship.toml" = {}
 "~/.config/uv/uv.toml" = {}
-"~/.gemini/AGENTS.md" = { source = ".codex/AGENTS.md" }
-# Still needed for T3 Code: it runs Antigravity with an isolated --gemini-dir, which skips
-# ~/.agents/skills and instead auto-links ~/.gemini/config/skills (and ~/.gemini/AGENTS.md).
-"~/.gemini/config/skills" = { source = "agent-skills/skills" }
 "~/.hushlogin" = {}
 "~/.zshenv" = {}
 "~/.zshrc" = {}
