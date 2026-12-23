@@ -44,7 +44,6 @@ dotfiles.root = "~/.config/mise"
 dotfiles.default_mode = "symlink"
 
 [dotfiles]
-"~/.agents/skills" = { source = "agent-skills/skills" }
 "~/.bunfig.toml" = {}
 "~/.codex/AGENTS.md" = {}
 "~/.config/git/config" = {}
