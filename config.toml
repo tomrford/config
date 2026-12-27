@@ -50,6 +50,5 @@ dotfiles.default_mode = "symlink"
 "~/.config/nvim" = {}
 "~/.config/starship.toml" = {}
 "~/.config/uv/uv.toml" = {}
-"~/.hushlogin" = {}
 "~/.zshenv" = {}
 "~/.zshrc" = {}
