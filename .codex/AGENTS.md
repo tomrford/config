@@ -8,6 +8,7 @@
 - Prefer https for git clones.
 - Don't default to writing 'REPORT.md' or similar for research tasks unless asked; keep the info/results in the chat thread where I can read and discuss directly with you.
 - Notify me when review feedback begins to form scope creep over what I was initially asking for, rather than continuing.
+- while implementing a task, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.
 
 ## Tools
 
